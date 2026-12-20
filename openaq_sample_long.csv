@@ -1,0 +1,13 @@
+location_id,location,city,datetimeUtc,parameter,value,unit,latitude,longitude
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T00:00:00Z,pm25,78.5,µg/m³,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T00:00:00Z,pm10,124.2,µg/m³,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T00:00:00Z,relativehumidity,91.0,%,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T00:00:00Z,temperature,17.2,c,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T01:00:00Z,pm25,84.0,µg/m³,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T01:00:00Z,relativehumidity,94.0,%,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T01:00:00Z,temperature,16.8,c,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T01:30:00Z,pm25,90.0,µg/m³,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T02:00:00Z,pm25,69.5,µg/m³,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T02:00:00Z,pm10,110.0,µg/m³,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T02:00:00Z,relativehumidity,86.0,%,12.9716,77.5946
+101,Bengaluru Sample Station,Bengaluru,2026-01-15T02:00:00Z,temperature,18.4,c,12.9716,77.5946

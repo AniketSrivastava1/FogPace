@@ -1,0 +1,12 @@
+{
+  "Bengaluru": {"latitude": 12.9716, "longitude": 77.5946},
+  "Mumbai": {"latitude": 19.0760, "longitude": 72.8777},
+  "Delhi": {"latitude": 28.6139, "longitude": 77.2090},
+  "Chennai": {"latitude": 13.0827, "longitude": 80.2707},
+  "Hyderabad": {"latitude": 17.3850, "longitude": 78.4867},
+  "Kolkata": {"latitude": 22.5726, "longitude": 88.3639},
+  "Pune": {"latitude": 18.5204, "longitude": 73.8567},
+  "Ahmedabad": {"latitude": 23.0225, "longitude": 72.5714},
+  "Jaipur": {"latitude": 26.9124, "longitude": 75.7873},
+  "Lucknow": {"latitude": 26.8467, "longitude": 80.9462}
+}
